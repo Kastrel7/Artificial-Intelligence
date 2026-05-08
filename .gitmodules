@@ -1,0 +1,3 @@
+[submodule "GeneticAlgorithm/DonkeyKongGA"]
+	path = GeneticAlgorithm/DonkeyKongGA
+	url = git@github.com:Kastrel7/DonkeyKongGA.git
